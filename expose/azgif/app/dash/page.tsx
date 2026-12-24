@@ -169,7 +169,7 @@ const DashPage = () => {
           transition={{ delay: 0.5 }}
         >
           <motion.a 
-            href="https://az.ya-ya.tech/A-AZ900#01-motivation" 
+            href="https://azure.yaya.qa/A-AZ900#01-motivation" 
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#50e6ff] to-[#00b7ff] text-[#003a6c] font-bold py-5 px-12 rounded-full shadow-lg text-xl"
